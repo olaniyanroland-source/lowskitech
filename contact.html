@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Lowskitech</title>
+    <meta
+      name="description"
+      content="Contact Lowskitech to discuss your website, redesign, or digital product project."
+    />
+    <meta name="web3forms-access-key" content="9943950b-c1b5-4273-a0a7-a9bc9ccd0acb" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/jpeg" href="assets/fav.jpeg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header">
+        <a class="brand" href="index.html">
+          <img class="brand-logo" src="assets/logol.jpeg" alt="Lowskitech logo" />
+          <span class="brand-text"><span class="brand-text-primary">Lowski</span><span class="brand-text-secondary">Tech</span></span>
+        </a>
+        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="site-nav">
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="work.html">Work</a>
+          <a href="about.html">About</a>
+          <a class="active" href="contact.html">Contact</a>
+          <a class="nav-cta-link" href="start-project.html">Start a Project <span class="cta-arrow" aria-hidden="true">↗</span></a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="page-hero section">
+          <div class="page-hero-copy">
+            <p class="eyebrow">Contact</p>
+            <h1>Let’s build a website your team is proud to send people to.</h1>
+            <p class="lede">
+              Share a bit about your company, timeline, and goals. We’ll come back with the right
+              next step.
+            </p>
+          </div>
+          <div class="page-hero-visual">
+            <article class="code-window">
+              <div class="code-window-bar">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="code-window-body">
+                <div class="code-sidebar">
+                  <span></span><span></span><span></span><span></span>
+                </div>
+                <div class="code-editor">
+                  <p><span class="code-comment">const</span> inquiry = {</p>
+                  <p>  <span class="code-key">team</span>: <span class="code-string">"ready"</span>,</p>
+                  <p>  <span class="code-key">timeline</span>: <span class="code-string">"clear"</span>,</p>
+                  <p>  <span class="code-key">nextStep</span>: <span class="code-string">"reply"</span></p>
+                  <p>};</p>
+                  <p class="code-spacer"></p>
+                  <p><span class="code-fn">connect</span>(inquiry);</p>
+                  <p class="code-output">Let’s build a website your team is proud to share.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section contact-layout">
+          <article class="contact-card">
+            <h2>Start the conversation</h2>
+            <form
+              class="contact-form"
+              data-web3forms-form
+              data-success-message="Thanks for reaching out. Your inquiry has been sent."
+            >
+              <input type="hidden" name="subject" value="New contact inquiry from Lowskitech website" />
+              <input type="hidden" name="from_name" value="Lowskitech Website" />
+              <input type="checkbox" name="botcheck" class="form-botcheck" tabindex="-1" autocomplete="off" />
+              <label>
+                Name
+                <input type="text" name="name" placeholder="Your name" required />
+              </label>
+              <label>
+                Email
+                <input type="email" name="email" placeholder="you@company.com" required />
+              </label>
+              <label>
+                Company
+                <input type="text" name="company" placeholder="Company name" />
+              </label>
+              <label>
+                Project Details
+                <textarea
+                  name="details"
+                  rows="6"
+                  placeholder="Tell us what you're building, improving, or launching."
+                  required
+                ></textarea>
+              </label>
+              <button class="button button-primary" type="submit">Send Inquiry</button>
+            </form>
+          </article>
+          <aside class="contact-side">
+            <article class="glass-card">
+              <p class="card-label">Typical Projects</p>
+              <ul class="card-list">
+                <li>Company websites</li>
+                <li>Landing pages and campaigns</li>
+                <li>Redesigns and migrations</li>
+              </ul>
+            </article>
+            <article class="glass-card">
+              <p class="card-label">Response Time</p>
+              <p class="big-stat">24 hours</p>
+              <p>We usually reply within one business day with next steps.</p>
+            </article>
+            <article class="glass-card map-card">
+              <p class="card-label">Find Us</p>
+              <div class="map-frame">
+                <iframe
+                  title="Lowskitech location map"
+                  src="https://www.openstreetmap.org/export/embed.html?bbox=5.1431%2C7.2026%2C5.2431%2C7.3026&layer=mapnik&marker=7.2526%2C5.1931"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
+              </div>
+              <p class="map-note">Akure, Ondo State,Nigeria.</p>
+              <div class="map-link-row">
+                <a class="button button-secondary map-link" href="https://www.google.com/maps?q=7.2526,5.1931" target="_blank" rel="noreferrer">Open in Google Maps</a>
+                <a class="button button-secondary map-link" href="https://maps.apple.com/?ll=7.2526,5.1931&q=Akure%2C%20Ondo%20State" target="_blank" rel="noreferrer">Open in Apple Maps</a>
+              </div>
+            </article>
+          </aside>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div>
+          <a class="brand footer-brand" href="index.html">
+            <img class="brand-logo" src="assets/logol.jpeg" alt="Lowskitech logo" />
+            <span class="brand-text"><span class="brand-text-primary">Lowski</span><span class="brand-text-secondary">Tech</span></span>
+          </a>
+          <p>Web strategy, design, and development for brands ready to grow.</p>
+          <p>&copy;<span class="brand-inline"><span class="brand-text-primary">Lowski</span><span class="brand-text-secondary">Tech</span></span> 2026 | ALL RIGHTS RESERVED</p>
+        </div>
+        <div class="footer-links">
+          <a href="services.html">Services</a>
+          <a href="work.html">Work</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="start-project.html">Start a Project <span class="cta-arrow" aria-hidden="true">↗</span></a>
+        </div>
+        <div class="social-links">
+          <a href="https://wa.me/+2349138823341" target="_blank" rel="noreferrer" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M19.05 4.94A9.87 9.87 0 0 0 12.02 2C6.55 2 2.1 6.45 2.1 11.92c0 1.75.46 3.46 1.33 4.96L2 22l5.27-1.38a9.93 9.93 0 0 0 4.75 1.21h.01c5.47 0 9.92-4.45 9.92-9.92a9.85 9.85 0 0 0-2.9-6.97Zm-7.03 15.2h-.01a8.27 8.27 0 0 1-4.2-1.15l-.3-.18-3.13.82.84-3.05-.2-.31a8.23 8.23 0 0 1-1.27-4.35c0-4.55 3.71-8.26 8.27-8.26 2.2 0 4.27.85 5.83 2.42a8.19 8.19 0 0 1 2.42 5.83c0 4.56-3.7 8.27-8.25 8.27Zm4.54-6.2c-.25-.12-1.47-.72-1.7-.8-.23-.08-.4-.12-.57.12-.16.25-.65.8-.79.96-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.25-.74-.66-1.24-1.47-1.39-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.57-1.38-.78-1.89-.21-.5-.42-.43-.57-.43h-.49c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.54c.12.17 1.73 2.64 4.19 3.7.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/>
+            </svg>
+            <span class="sr-only">WhatsApp</span>
+          </a>
+          <a href="https://instagram.com/lowskitech" target="_blank" rel="noreferrer" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M7.75 2h8.5A5.76 5.76 0 0 1 22 7.75v8.5A5.76 5.76 0 0 1 16.25 22h-8.5A5.76 5.76 0 0 1 2 16.25v-8.5A5.76 5.76 0 0 1 7.75 2Zm0 1.8A3.96 3.96 0 0 0 3.8 7.75v8.5a3.96 3.96 0 0 0 3.95 3.95h8.5a3.96 3.96 0 0 0 3.95-3.95v-8.5a3.96 3.96 0 0 0-3.95-3.95Zm8.95 1.35a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3ZM12 6.86A5.14 5.14 0 1 1 6.86 12 5.15 5.15 0 0 1 12 6.86Zm0 1.8A3.34 3.34 0 1 0 15.34 12 3.34 3.34 0 0 0 12 8.66Z"/>
+            </svg>
+            <span class="sr-only">Instagram</span>
+          </a>
+          <a href="https://x.com/Rolandwale80s" target="_blank" rel="noreferrer" aria-label="Twitter">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M18.9 2H22l-6.77 7.74L23 22h-6.1l-4.77-6.24L6.67 22H3.56l7.24-8.28L1 2h6.25l4.31 5.69L18.9 2Zm-1.09 18.14h1.72L6.31 3.77H4.47Z"/>
+            </svg>
+            <span class="sr-only">Twitter</span>
+          </a>
+        </div>
+      </footer>
+    </div>
+
+    <a
+      class="floating-whatsapp"
+      href="https://wa.me/2349138823341"
+      target="_blank"
+      rel="noreferrer"
+      aria-label="Chat with Lowskitech on WhatsApp"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M19.05 4.94A9.87 9.87 0 0 0 12.02 2C6.55 2 2.1 6.45 2.1 11.92c0 1.75.46 3.46 1.33 4.96L2 22l5.27-1.38a9.93 9.93 0 0 0 4.75 1.21h.01c5.47 0 9.92-4.45 9.92-9.92a9.85 9.85 0 0 0-2.9-6.97Zm-7.03 15.2h-.01a8.27 8.27 0 0 1-4.2-1.15l-.3-.18-3.13.82.84-3.05-.2-.31a8.23 8.23 0 0 1-1.27-4.35c0-4.55 3.71-8.26 8.27-8.26 2.2 0 4.27.85 5.83 2.42a8.19 8.19 0 0 1 2.42 5.83c0 4.56-3.7 8.27-8.25 8.27Zm4.54-6.2c-.25-.12-1.47-.72-1.7-.8-.23-.08-.4-.12-.57.12-.16.25-.65.8-.79.96-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.25-.74-.66-1.24-1.47-1.39-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.57-1.38-.78-1.89-.21-.5-.42-.43-.57-.43h-.49c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.54c.12.17 1.73 2.64 4.19 3.7.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/>
+      </svg>
+      <span class="sr-only">WhatsApp</span>
+    </a>
+
+    <script src="script.js"></script>
+  </body>
+</html>
